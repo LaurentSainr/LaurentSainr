@@ -33,7 +33,7 @@
 * **Politics & Catallactics:** Reading and phylisophing about economics, market theory, and politica
 * **Old Vehicle Engines:** Fixing (and later tuning) two-strokes and older mechanical engines—carburetors, clutches, seals, and wiring from scratch
 * **Aviation:** Supersonic COMERCIAL airframes (Concorde, TU144, Boeing 20707), flight mechanics, and ATC operations
-* **Software & Ricing:** Building web/CLI tools and larping [`hyprsonic`](https://github.com/Laurentsainr), my Concorde-inspired Hyprland rice
+* **Software & Ricing:** Building web/CLI tools and larping [`hyprsonic`](https://github.com/Laurentsainr/hyprsonic), my Concorde-inspired Hyprland rice
 
 ---
 
@@ -77,7 +77,7 @@
 * **Politika & Katalakxia:** Čítanie a filosofovanie o ekonómii, teórii trhu a o politickich systémoch
 * **Staré motory vozidiel:** opravy (a následný duning) dvojtaktov a mechanických motoroch — karburátory, spojky, tesnenia a kabeláž
 * **Letectvo:** Nadzvukové KOMERČNÉ lietadlá (Concorde, TU144, Boeing 2707), mechanika letu a riadenie letovej prevádzky
-* **Softvér & Ricing:** Tvorba webových/CLI nástrojov a larp [`hyprsonic`](https://github.com/Laurentsainr), môjho Hyprland rice inšpirovaného Concordom.
+* **Softvér & Ricing:** Tvorba webových/CLI nástrojov a larp [`hyprsonic`](https://github.com/Laurentsainr/hyprsonic), môjho Hyprland rice inšpirovaného Concordom.
 
 ### Denná výbava a prostredie
 
@@ -101,7 +101,6 @@
 
 <div align="center">
 
-![Rastislavson Card](./assets/rastislavson.jpg)
 ![Rastislavson SK+ Card](./assets/rastislavsonsk+.png)
 
 `made with a brain, not a LLM`
