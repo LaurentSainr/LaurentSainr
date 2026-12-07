@@ -16,7 +16,13 @@
 
 ### `fastfetch`
 
-![Concorde](./assets/image_bb3826.jpeg)
+<table>
+  <tr>
+    <td valign="middle" width="240">
+      <img src="./assets/image_bb3826.jpg" alt="Concorde" width="220" />
+    </td>
+    <td valign="middle">
+
 ```text	
 	NAME     :: Rastislavson
 	BASE     :: Bratislava, SK
@@ -62,7 +68,13 @@
 
 ### `fastfetch` (SK)
 
-![Concorde](./assets/image_bb3826.jpeg)
+<table>
+  <tr>
+    <td valign="middle" width="240">
+      <img src="./assets/image_bb3826.jpg" alt="Concorde" width="220" />
+    </td>
+    <td valign="middle">
+
 ```text
 	MENO     :: Rastislavson
 	ZÁKLADŇA :: Bratislava, SK
