@@ -117,6 +117,7 @@
 
 ![Rastislavson SK+ Card](./assets/rastislavsonsk+.png)
 
-`made with a brain, not a LLM`
+`made with a brain, not a LLM
+second account after ban`
 
 </div>
