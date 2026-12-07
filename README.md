@@ -67,57 +67,8 @@
 
 ---
 
-<details>
-<summary>Slovensky / Slovak translation</summary>
 
 
-<table>
-  <tr>
-    <td width="230" valign="middle" align="center">
-      <img src="./assets/image_bb3826.jpeg" width="210" alt="Concorde delta wing" />
-    </td>
-    <td valign="middle">
-
-
-```text
-	MENO     :: Rastislavson
-	ZÁKLADŇA :: Bratislava, SK
-	OS       :: EndeavourOS (Hyprland) / macOS
-	IDE      :: Neovim, Notepad++
-	ZÁUJMY   :: Katalaktika, Politika, Staré motory, Letectvo
-	AUDIO    :: Yeezus / Synth
-```
-
-
-* **Politika & Katalakxia:** Čítanie a filosofovanie o ekonómii, teórii trhu a o politickich systémoch
-* **Staré motory vozidiel:** opravy (a následný duning) dvojtaktov a mechanických motoroch — karburátory, spojky, tesnenia a kabeláž
-* **Letectvo:** Nadzvukové KOMERČNÉ lietadlá (Concorde, TU144, Boeing 2707), mechanika letu a riadenie letovej prevádzky
-* **Softvér & Ricing:** Tvorba webových/CLI nástrojov a larp [`hyprsonic`](https://github.com/Laurentsainr/hyprsonic), môjho Hyprland rice inšpirovaného Concordom.
-
-
-| Kategória | Zostava |
-| :--- | :--- |
-| **Notebooky** | ThinkPad T14 Gen 2 (EndeavourOS + Hyprland) & MacBook Air M1 (Skôr dekstop a server ako Daily Driver) |
-| **Editory** | Neovim & Notepad++ |
-| **Konzola** | PlayStation 5 |
-
-### Kontakt
-
-* **Web:** [rastislavson.name](https://rastislavson.name)
-* **E-mail:** `rasto@rastislavson.name`
-* **Discord:** `laurentsainr`
-* **Instagram:** [@rastislavson](https://instagram.com/rastislavson)
-* **IRC:** `LaurentSainr` on `irc.libera.chat` *(ping alebo message keď som online)*
-
-</details>
-
----
-
-<div align="center">
-
-![Rastislavson SK+ Card](./assets/rastislavsonsk+.png)
-
-`made with a brain, not a LLM
-second account after ban`
-
-</div>
+<p align="center">
+  <code>made with a brain, not a LLM second account after ban</code>
+</p>
