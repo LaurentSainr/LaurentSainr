@@ -18,10 +18,11 @@
 
 <table>
   <tr>
-    <td valign="middle" width="210">
-      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="200" />
+    <td valign="middle" width="240">
+      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
     </td>
     <td valign="middle">
+
 
 
 ```text	
@@ -71,10 +72,11 @@
 
 <table>
   <tr>
-    <td valign="middle" width="210">
-      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="200" />
+    <td valign="middle" width="240">
+      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
     </td>
     <td valign="middle">
+
 
 ```text
 	MENO     :: Rastislavson
