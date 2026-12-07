@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**LaurentSainr/LaurentSainr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `rastislavson@concorde` // `hyprsonic`
 
-Here are some ideas to get you started:
+**Rastislavson** (`@Laurentsainr`) — software tools, Linux/Hyprland rice, two-stroke mechanics, and supersonic aviation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-@Laurentsainr-111113?style=for-the-badge&logo=github&logoColor=ef4444)](https://github.com/Laurentsainr)
+[![Theme](https://img.shields.io/badge/THEME-hyprsonic-18181b?style=for-the-badge&color=ef4444)](#)
+[![WM](https://img.shields.io/badge/WM-Hyprland-111113?style=for-the-badge&labelColor=27272a&color=f4f4f5)](#)
+
+</div>
+
+---
+
+### `neofetch`
+
+```text
+          /\            USER   :: rastislavson
+         /  \           HOST   :: hyprsonic
+        / /\ \          WM     :: Hyprland + Waybar + Rofi + SwayNC
+       / ____ \         STACK  :: Lua, Shell, Python, HTML/CSS/JS
+      /_/    \_\        RIG    :: ThinkPad T460 (Arch/Hyprland) & MacBook Air M1
+     delta-wing         AUDIO  :: Yeezus / Synth / KZ IEMs
