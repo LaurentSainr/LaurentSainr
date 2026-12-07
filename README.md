@@ -18,8 +18,8 @@
 
 <table>
   <tr>
-    <td valign="middle" width="240">
-      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
+    <td width="230" valign="middle" align="center">
+      <img src="./assets/image_bb3826.jpeg" width="210" alt="Concorde delta wing" />
     </td>
     <td valign="middle">
 
@@ -33,10 +33,13 @@
 	INTEREST :: Catallactics, Politics, Old Engines, Aviation
 	AUDIO    :: Yeezus / Tsoi, Kino / kraftwerk / Fatboy Slim
 ```
+</td>
+  </tr>
+</table>
 
 ---
 
-### 
+
 
 * **Politics & Catallactics:** Reading and phylisophing about economics, market theory, and politica
 * **Old Vehicle Engines:** Fixing (and later tuning) two-strokes and older mechanical engines—carburetors, clutches, seals, and wiring from scratch
@@ -45,7 +48,6 @@
 
 ---
 
-### Daily driver & Environment
 
 | Category | Setup |
 | :--- | :--- |
@@ -68,12 +70,11 @@
 <details>
 <summary>Slovensky / Slovak translation</summary>
 
-### `fastfetch` (SK)
 
 <table>
   <tr>
-    <td valign="middle" width="240">
-      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
+    <td width="230" valign="middle" align="center">
+      <img src="./assets/image_bb3826.jpeg" width="210" alt="Concorde delta wing" />
     </td>
     <td valign="middle">
 
@@ -87,14 +88,12 @@
 	AUDIO    :: Yeezus / Synth
 ```
 
-### Čomu sa venujem
 
 * **Politika & Katalakxia:** Čítanie a filosofovanie o ekonómii, teórii trhu a o politickich systémoch
 * **Staré motory vozidiel:** opravy (a následný duning) dvojtaktov a mechanických motoroch — karburátory, spojky, tesnenia a kabeláž
 * **Letectvo:** Nadzvukové KOMERČNÉ lietadlá (Concorde, TU144, Boeing 2707), mechanika letu a riadenie letovej prevádzky
 * **Softvér & Ricing:** Tvorba webových/CLI nástrojov a larp [`hyprsonic`](https://github.com/Laurentsainr/hyprsonic), môjho Hyprland rice inšpirovaného Concordom.
 
-### Denná výbava a prostredie
 
 | Kategória | Zostava |
 | :--- | :--- |
