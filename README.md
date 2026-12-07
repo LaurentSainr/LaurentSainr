@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td valign="middle" width="240">
-      <img src="./assets/image_bb3826.jpg" alt="Concorde" width="220" />
+      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
     </td>
     <td valign="middle">
 
@@ -71,7 +71,7 @@
 <table>
   <tr>
     <td valign="middle" width="240">
-      <img src="./assets/image_bb3826.jpg" alt="Concorde" width="220" />
+      <img src="./assets/image_bb3826.jpeg" alt="Concorde" width="220" />
     </td>
     <td valign="middle">
 
