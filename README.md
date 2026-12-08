@@ -4,7 +4,7 @@
 
 # `rastislavson???`
 
-**Rastislavson** // im from Bratislava, Slovakia. i like politics, catallactics, old vehicle engines, aviation, and ricing Linux?
+**Rastislavson** // im from Bratislava, Slovakia. i like politics, catallactics, old 2T engines, aviation, and larping Linux?
 
 [![Website](https://img.shields.io/badge/WEB-rastislavson.name-111113?style=for-the-badge&color=ef4444)](https://rastislavson.name)
 [![GitHub](https://img.shields.io/badge/GITHUB-@Laurentsainr-18181b?style=for-the-badge&logo=github&logoColor=ef4444)](https://github.com/Laurentsainr)
@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="230" valign="middle" align="center">
-      <img src="./assets/image_bb3826.jpeg" width="210" alt="Concorde delta wing" />
+      <img src="./assets/image_bb3826.jpeg" width="210" alt="concorde" />
     </td>
     <td valign="middle">
 
@@ -27,11 +27,12 @@
 
 ```text	
 	NAME     :: Rastislavson
-	BASE     :: Bratislava, SK
+	KERNEL   :: Bratislava @ SK
 	OS       :: EndeavourOS (Hyprland) / macOS
 	IDE      :: Neovim, Notepad++
-	INTEREST :: Catallactics, Politics, Old Engines, Aviation
-	AUDIO    :: Yeezus / Tsoi, Kino / kraftwerk / Fatboy Slim
+	INTEREST :: Catallactics // Politics // Old Engines // Aviation
+	MUSIC    :: Yeezus // Tsoi / Kino // kraftwerk // Fatboy Slim
+	VEHICLE  :: Babetta 210
 ```
 </td>
   </tr>
@@ -41,9 +42,9 @@
 
 
 
-* **Politics & Catallactics:** Reading and phylisophing about economics, market theory, and politica
-* **Old Vehicle Engines:** Fixing (and later tuning) two-strokes and older mechanical engines—carburetors, clutches, seals, and wiring from scratch
-* **Aviation:** Supersonic COMERCIAL airframes (Concorde, TU144, Boeing 20707), flight mechanics, and ATC operations
+* **Politics & Catallactics:** Reading // phylisophing about economics / market theory / and politics
+* **Old Vehicle Engines:** Fixing (and later tuning) two-strokes / older mechanical engines—carburetors / clutches / seals / and wiring from scratch
+* **Aviation:** Supersonic COMERCIAL airframes (Concorde / TU144 / Boeing 20707) // flight mechanics // ATC operations
 * **Software & Ricing:** Building web/CLI tools and larping [`hyprsonic`](https://github.com/Laurentsainr/hyprsonic), my Concorde-inspired Hyprland rice
 
 ---
@@ -51,7 +52,7 @@
 
 | Category | Setup |
 | :--- | :--- |
-| **Laptops** | ThinkPad T14 Gen 2 (EndeavourOS + Hyprland) & MacBook Air M1 (desktop/server)|
+| **Laptops** | ThinkPad T14 Gen 2 (EndeavourOS / Hyprland) // MacBook Air M1 (desktop/server)|
 | **Editors** | Neovim & Notepad++ |
 | **Console** | PlayStation 5 |
 
