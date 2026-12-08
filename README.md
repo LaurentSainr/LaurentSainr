@@ -2,9 +2,9 @@
 
 [![GIPHY](https://media.giphy.com/media/sQwA8v3JcdSubw4zM9/giphy.gif)](https://giphy.com/gifs/barato-taller-neumticos-sQwA8v3JcdSubw4zM9)
 
-# `rastislavson@bratislava`
+# `rastislavson???`
 
-**Rastislavson** // from Bratislava, Slovakia. i like politics, catallactics, old vehicle engines, aviation, and ricing Linux?
+**Rastislavson** // im from Bratislava, Slovakia. i like politics, catallactics, old vehicle engines, aviation, and ricing Linux?
 
 [![Website](https://img.shields.io/badge/WEB-rastislavson.name-111113?style=for-the-badge&color=ef4444)](https://rastislavson.name)
 [![GitHub](https://img.shields.io/badge/GITHUB-@Laurentsainr-18181b?style=for-the-badge&logo=github&logoColor=ef4444)](https://github.com/Laurentsainr)
