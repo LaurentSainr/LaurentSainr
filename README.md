@@ -64,7 +64,7 @@
 * **Email:** `rasto@rastislavson.name`
 * **Discord:** `laurentsainr`
 * **Instagram:** [@rastislavson](https://instagram.com/rastislavson)
-* **IRC:** `LaurentSainr` on `irc.libera.chat` *(ping or message when online)*
+* **XMPP:** `Rastio@jabbers.one`
 
 ---
 
