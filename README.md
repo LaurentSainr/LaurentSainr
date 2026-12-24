@@ -52,7 +52,7 @@
 
 | Category | Setup |
 | :--- | :--- |
-| **Laptops** | ThinkPad T14 Gen 2 (EndeavourOS / Hyprland) // MacBook Air M1 (desktop/server)|
+| **Puters** | ThinkPad T14 Gen 2 (Arch / Hyprland) // MacBook Air M1 (desktop/server)|
 | **Editors** | Neovim & Notepad++ |
 | **Console** | PlayStation 5 |
 
