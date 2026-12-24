@@ -60,11 +60,10 @@
 
 ### Reachout touch me
 
-* **Web:** [rastislavson.name](https://rastislavson.name)
-* **Email:** `rasto@rastislavson.name`
+* **Web:** [rastislavson.dev](https://rastislavson.dev)
+* **Email:** `rastio@rastio.dev`
 * **Discord:** `laurentsainr`
 * **Instagram:** [@rastislavson](https://instagram.com/rastislavson)
-* **XMPP:** `Rastio@jabbers.one`
 
 ---
 
