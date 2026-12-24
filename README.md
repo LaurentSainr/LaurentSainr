@@ -60,7 +60,7 @@
 
 ### Reachout touch me
 
-* **Web:** [rastislavson.dev](https://rastislavson.dev)
+* **Web:** [rastio.dev](https://rastio.dev)
 * **Email:** `rastio@rastio.dev`
 * **Discord:** `laurentsainr`
 * **Instagram:** [@rastislavson](https://instagram.com/rastislavson)
