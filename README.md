@@ -72,6 +72,9 @@
 
 <p align="center">
   <code>made with a brain, not a LLM second account after ban</code>
+
+</p>
+<p align="center">
   <code>made with a brain, not a LLM second account after ban</code>
 
 </p>
