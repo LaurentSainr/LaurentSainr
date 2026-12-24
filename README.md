@@ -6,7 +6,7 @@
 
 **Rastislavson** // im from Bratislava, Slovakia. i like politics, catallactics, old 2T engines, aviation, and larping Linux?
 
-[![Website](https://img.shields.io/badge/WEB-rastislavson.name-111113?style=for-the-badge&color=ef4444)](https://rastislavson.name)
+[![Website](https://img.shields.io/badge/WEB-rastio.dev-111113?style=for-the-badge&color=ef4444)](https://rastio.dev)
 [![GitHub](https://img.shields.io/badge/GITHUB-@Laurentsainr-18181b?style=for-the-badge&logo=github&logoColor=ef4444)](https://github.com/Laurentsainr)
 [![Instagram](https://img.shields.io/badge/IG-@rastislavson-111113?style=for-the-badge&logo=instagram&logoColor=f4f4f5)](https://instagram.com/rastislavson)
 
