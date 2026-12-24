@@ -28,7 +28,7 @@
 ```text	
 	NAME     :: Rastislavson
 	KERNEL   :: Bratislava @ SK
-	OS       :: EndeavourOS (Hyprland) / macOS
+	OS       :: Arch GNU/Linux
 	IDE      :: Neovim, Notepad++
 	INTEREST :: Catallactics // Politics // Old Engines // Aviation
 	MUSIC    :: Yeezus // Tsoi / Kino // kraftwerk // Fatboy Slim
